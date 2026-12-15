@@ -1,24 +1,27 @@
 # Ashenwake
 
-A fantasy survival adventure for browser and desktop.
+A fantasy survival adventure for browser, with desktop packaging planned on the same web build.
 
-## Premise
+## Play now
 
-The old beacon at Greyfen has gone dark. Stranded on a rain-soaked coast, you gather what you need to survive, uncover the history of the drowned kingdom, and decide what deserves to be saved.
+Open [the live source page](https://andrewsmith4501-oss.github.io/survival/) after enabling GitHub Pages from **Settings → Pages → Deploy from a branch → main / root**. Or download/clone this repository and open `index.html` in a browser. No build tools are required.
 
-## Direction
+## First playable slice
 
-Original setting and characters, drawing on the wonder of tabletop fantasy and sweeping mythic adventures. The first milestone is a browser-playable vertical slice; the same web build will be packaged for desktop with Tauri.
+Explore the Greyfen coast with WASD, arrow keys, or by clicking the map. Press E to interact and Space to defend yourself. Gather driftwood and moonleaf, craft a torch, and wake the beacon. Progress saves in your browser with localStorage.
 
-## Current status
+## Controls
 
-The repository is an initial project shell. Gameplay, original art, sound, and desktop packaging are planned for the first playable milestone.
+- WASD / arrows: move
+- Shift: move faster
+- E: interact
+- Space: attack during the wolf encounter
+- Click the map or landmarks: move and interact
 
-## Planned first slice
+## Setting
 
-- Explore the Greyfen coast
-- Gather resources and craft survival gear
-- Follow a quest thread through environmental clues
-- Face a first hostile encounter
-- Save progress locally
-- Run in a browser and as a desktop app
+The old beacon at Greyfen has gone dark. Stranded on a rain-soaked coast, you gather what you need to survive, uncover the history of the drowned kingdom, and decide what deserves to be saved. The setting and characters are original, with inspiration drawn from tabletop fantasy and sweeping mythic adventures.
+
+## Desktop
+
+The current prototype runs in a browser. Desktop packaging with Tauri is the next milestone; it is not included yet.
