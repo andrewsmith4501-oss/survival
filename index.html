@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111916"><title>Ashenwake — Greyfen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+<header><a class="wordmark" href="#">ASHENWAKE</a><span class="chapter">THE GREYFEN COAST · YEAR 713</span><button id="sound" class="icon-button" title="Toggle ambience">♫ <span>Sound</span></button></header>
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow"><i></i> A SURVIVAL FANTASY</div><h1>The beacon<br>has <em>fallen silent.</em></h1><p>Salt wind claws at the shore. Somewhere beyond the black pines, an old light waits to be kindled.</p><button id="begin" class="primary">CONTINUE JOURNEY <span>→</span></button><small>WASD / ARROWS TO MOVE · E TO INTERACT · SPACE TO STRIKE</small></div>
+<div class="scene" aria-label="Illustrated misty fantasy coastline"><div class="moon"></div><div class="mountains"></div><div class="pine pine1"></div><div class="pine pine2"></div><div class="pine pine3"></div><div class="shore"></div><div class="beacon"><i></i></div><div id="player" class="player">✦</div><div class="scene-label">GREYFEN · LOW TIDE</div></div></section>
+<div class="gamegrid">
+<section class="world card"><div class="cardhead"><div><span class="eyebrow">FIELD JOURNAL · DAY <b id="day">1</b></span><h2 id="location">The Strand</h2></div><div class="weather">☁ <span>RAIN & SALT</span></div></div>
+<div class="map" id="map" tabindex="0" aria-label="Exploration map"><div class="fog"></div><div class="landmark camp" data-tip="A half-collapsed camp."><span>⌂</span></div><div class="landmark driftwood" data-tip="Driftwood washed up in the tide."><span>♧</span></div><div class="landmark herb" data-tip="Pale moonleaf grows between stones."><span>✿</span></div><div class="landmark shrine" data-tip="A carved stone marks an older road."><span>ᛟ</span></div><div class="landmark wolf" data-tip="Something prowls in the fog."><span>◈</span></div><div class="mapplayer" id="mapplayer">✦</div><div class="coords">NORTH SHORE · 04:17</div><div id="toast" class="toast">The tide left something behind.</div></div>
+<div class="controls"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE</span><span><kbd>E</kbd> INTERACT</span><span><kbd>SPACE</kbd> ATTACK</span><span><kbd>SHIFT</kbd> RUN</span></div></section>
+<aside class="sidebar">
+<section class="card stats"><div class="section-title">CONDITION <span id="status">COLD</span></div><div class="meter"><label>VITALITY</label><div><i id="healthbar"></i></div><b id="health">82</b></div><div class="meter"><label>WARMTH</label><div><i id="warmbar"></i></div><b id="warmth">61</b></div><div class="meter"><label>HUNGER</label><div><i id="foodbar"></i></div><b id="hunger">76</b></div></section>
+<section class="card quest"><div class="section-title">ACTIVE THREAD <span>✧</span></div><div class="questname">A Light Beneath the Rain</div><p id="questtext">Find dry tinder and kindling. The old beacon may still answer.</p><div class="objective"><i id="objectiveDot"></i><span id="objective">Gather 2 driftwood</span></div><div class="progress"><i id="progressbar"></i></div></section>
+<section class="card inventory"><div class="section-title">PACK <span id="packcount">0 / 8</span></div><div class="items" id="items"></div><div class="craft"><button id="craft" disabled>✦ &nbsp; CRAFT A TORCH <span>2 WOOD + 1 MOONLEAF</span></button></div></section>
+<section class="card log"><div class="section-title">FIELD NOTES</div><div id="log"><p><i>04:17</i> You wake beneath a torn sail.</p><p><i>04:18</i> The beacon is dark. The shore is not empty.</p></div></section>
+</aside></div>
+<footer><span>ASHENWAKE</span><span>AN ORIGINAL SURVIVAL TALE</span><span>PROGRESS SAVES LOCALLY</span></footer>
+</main><script src="game.js"></script>
+</body></html>
